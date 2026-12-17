@@ -22,4 +22,4 @@ h1{font-size:clamp(2rem,7vw,3.2rem);margin:20px 0 6px;line-height:1.1}
 .code:hover{background:rgba(255,93,162,.15)}
 footer{text-align:center;padding:32px 20px 40px;color:#b9a8b9;border-top:1px solid #2a1c33}
 footer a{color:#ff5da2}
-@media (max-width:480px){.hero{padding:40px 16px 32px}.hero-photo{width:150px;height:150px}.projects{padding:24px 16px 36px}.card img{height:170px}}
+@media (max-width:480px){.hero{padding:40px 16px 32px}.hero-photo{width:150px;height:150px}.projects{padding:24px 16px 36px}.card img{height:170px}} .social-icons{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center} .social-icons a{display:inline-flex;line-height:0;padding:6px;border-radius:50%;background:#f5eef5;transition:transform .2s ease,box-shadow .2s ease} .social-icons a:hover{transform:translateY(-2px) scale(1.1);box-shadow:0 0 0 2px #ff5da2,0 0 12px rgba(255,93,162,.6)} .social-icons img{display:block;width:30px;height:30px}
